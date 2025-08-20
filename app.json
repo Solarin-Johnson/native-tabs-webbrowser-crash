@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "create-expo-app",
-    "slug": "create-expo-app",
+    "name": "native-tabs-webbrowser-crash",
+    "slug": "native-tabs-webbrowser-crash",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -9,7 +9,8 @@
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.solarin.native-tabs-webbrowser-crash"
     },
     "android": {
       "adaptiveIcon": {
@@ -17,7 +18,8 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": true
+      "predictiveBackGestureEnabled": true,
+      "package": "com.solarin.createexpoapp"
     },
     "web": {
       "output": "static",
